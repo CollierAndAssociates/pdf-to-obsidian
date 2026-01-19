@@ -1,0 +1,24 @@
+# Environment
+.env
+.venv/
+*.pyc
+__pycache__/
+.pytest_cache/
+archive/
+
+# Data
+data/*
+!data/.gitkeep
+
+# IDE
+.vscode/
+.idea/
+
+# Logs
+logs/
+*.log
+
+# Models
+*.bin
+*.pt
+*.onnx
